@@ -1,0 +1,17 @@
+# DVC-AN20 (华为畅享20 Pro) Root 实测镜像 SHA256 校验表
+# 校验方法（Windows PowerShell）：
+#   Get-FileHash -Algorithm SHA256 .\boot_apatch_11307.img
+# 校验方法（Linux / macOS）：
+#   sha256sum boot_apatch_11307.img
+
+# 文件1：APatch 11307 修补后的第48行 boot（Root 成功镜像）
+# 字节大小: 25165824
+6a8a10b34f0a3a2ea5245bb9c7da0a3d6cceff699516a96f81af42c97c1c3d94  boot_apatch_11307.img
+
+# 文件2：纯原厂第49行独立 ramdisk（必须配套刷回）
+# 字节大小: 2097152
+6b0df9866ac80208d00649bc1884e672130acfad16213b579eb3f487d2961c31  ramdisk_orig_stock.img
+
+# 文件3：纯原厂 boot（救砖/回滚恢复用）
+# 字节大小: 25165824
+61918630364d6c7b5382b6652e4d6bf7c665b6b702a890ebf28970cc842a011f  boot_orig_stock.img
