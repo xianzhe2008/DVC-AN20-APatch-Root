@@ -1,0 +1,6 @@
+id=root_env_guard
+name=Root环境净化（锁定与验证状态伪装）
+version=1.0.0
+versionCode=1
+author=定制净化
+description=隐藏Bootloader解锁属性为已锁定/验证通过状态（仅运行时resetprop伪装，非真回锁BL），不修改boot镜像。

@@ -1,0 +1,6 @@
+id=dvc_smooth
+name=轻快流畅优化（动画0.5倍速）
+version=1.0.0
+versionCode=1
+author=定制优化
+description=缩短系统动画时长提升跟手感，保持默认schedutil均衡调度，不增加发热。

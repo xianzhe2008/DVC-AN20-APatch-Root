@@ -1,0 +1,6 @@
+id=dvc_hfr_90
+name=全局最高刷新率（90Hz 锁死版）
+version=2.1.0
+versionCode=3
+author=定制高刷
+description=真·全局锁死90Hz：SurfaceFlinger层强制只允许90Hz档位，shell域守护每2秒防系统回拉，重启自动锁死。点「执行」立即锁死；关闭开关或卸载自动恢复60Hz。注意：硬件最高90Hz非120Hz，全局高刷会增加少量耗电。
